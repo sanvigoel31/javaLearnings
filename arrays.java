@@ -8,6 +8,17 @@ public class arrays {
         marks[3] = 67;
         marks[4] = 98;
         System.out.println(marks[4]);
+        String [] students = {"Harry","Shubham","Sanvi","Anna"};
+        System.out.println(students.length);
+        System.out.println(students[2]);
 
+        //displaying an array using for loop
+        for(int i=0;i<marks.length;i++){
+            System.out.println(marks[i]);
+        }
+        //displaying an array in reverse order
+        for(int i=marks.length-1;i>=0;i--){
+            System.out.println(marks[i]);
+        }
     }
 }
