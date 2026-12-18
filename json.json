@@ -1,0 +1,12 @@
+{
+  "name": Harry,
+  "score": 57,
+  "isadmin": false,
+  "license": null,
+  "shopItem": ["food","sunflower_oil","clothes"],
+  "myobj": {
+    "name": "nested",
+    "marks": 45,
+    "shopitem": ["food","clothes","sunflower_oil"]
+  }
+}
